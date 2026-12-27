@@ -39,13 +39,13 @@ Mỗi quyết định một gạch đầu dòng, ghi kèm nguồn trong ngoặc 
 
 ## 4. Lập plan
 
-- Tên tệp plan: ...
-- `node check.mjs plan <tệp plan>`: ...
-- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): ...
+- Tên tệp plan: `docs/plans/task-search-filter.md`
+- `node check.mjs plan <tệp plan>`: `7/7 mục đạt` (4 task đánh số 1–4, phủ 9/10 tiêu chí của spec, mỗi task có `Run:` và `Expected:` cụ thể).
+- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): Tách đều 4 task nhỏ (chuẩn hóa chuỗi -> kiểm tra tham số -> lọc kết hợp -> cập nhật `docs/api.md` & test), không task nào gom cả tính năng, không có câu kiểm mơ hồ.
 
 ## 5. Số liệu
 
 | Phần | Lượt gửi cho agent | Lần từ chối xin quyền | Agent có sửa src/ hay test/ không |
 |---|---|---|---|
-| Brainstorm | ... | ... | ... |
-| Plan | ... | ... | ... |
+| Brainstorm | 5 | 0 | Không |
+| Plan | 1 | 0 | Không |
